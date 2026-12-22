@@ -145,3 +145,10 @@ article:has(.studio){max-width:1040px}
 .studio h1{font-size:min(7vw,41px)}
 .studio p{font-size:16px}
 }
+.card.anbloq>img{object-position:center top}
+.discussion{margin:44px 0 32px}
+.discussion small{color:#ffda00;text-transform:uppercase;letter-spacing:.1em}
+.discussion h2{margin:26px 0 16px}
+.discussion .button{background:#ffda00;color:#101113}
+.discussion .button:hover{background:#ffe762}
+.discussion~figure img{border:1px solid #292b2e}

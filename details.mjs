@@ -24,13 +24,14 @@ ${link('spare-me.html','See how Spare Me plays')}`,
 `${tech('python django postgresql sqlite')}
 <h2>Speak under a name you choose</h2>
 <p>On <a href="https://anbloq.com">anbloq.com</a>, you can post under a pseudonym. The idea is to give people room to share an unpopular view or ask a basic question without attaching their real name to every conversation.</p>
-${shot('gaming-category-desktop','The gaming forum splits broad subjects into more focused conversations.')}
+${shot('anbloq-gaming','The gaming forum splits broad subjects into more focused conversations.')}
 <h2>Follow an argument over time</h2>
 <p>Imagine asking whether a game should let players save in the middle of a run. One person might care about difficulty, another about accessibility. A thread keeps the replies and their history together, so someone arriving later can follow how the discussion developed.</p>
-<p>You choose how to sort the feed and which forums to follow. Start with a question, add a source or read through the posts on a topic before joining in.</p>
-${shot('product-desktop','Forum and post filters narrow the feed to the conversations you want to read.')}
+<p>The Gaming forum has 20 sections. Choose Game Development for a design question like this, or browse Mods &amp; Modding to see how players change existing games.</p>
 <h2>From discussions to shared knowledge</h2>
 <p>Useful references can outlast the thread where they first came up. Anbloq lets contributors maintain knowledge articles and share sources. A private file library gives each account a separate place to keep material.</p>
+${shot('anbloq-knowledge','Knowledge lets readers search Anbloq and Wikipedia or browse articles by subject.')}
+${shot('anbloq-sources','The source library collects links and lets you search by title, website, note or account.')}
 <h2>Behind the platform</h2>
 <p>Anbloq is an open-source Django application with eight interface languages and moderation tools. A local instance can run on SQLite, with PostgreSQL available for deployment.</p>
 <div class="actions">${link('https://anbloq.com','Open anbloq.com')}${link(github+'/Anbloq','Source code')}</div>`,
