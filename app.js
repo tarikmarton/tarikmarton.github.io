@@ -24,3 +24,33 @@ for(const row of document.querySelectorAll('.track')){
  }
  update()
 }
+const images=[...document.querySelectorAll('figure a')]
+if(images.length){
+ const gallery=document.createElement('dialog')
+ gallery.setAttribute('aria-label','Project screenshots')
+ gallery.innerHTML='<img alt=""><p aria-live="polite"></p><div><button>Previous</button><button>Next</button><button autofocus>Close</button></div>'
+ document.body.append(gallery)
+ const [prev,next,close]=gallery.querySelectorAll('button')
+ const picture=gallery.querySelector('img')
+ let current
+ function show(index){
+  current=(index+images.length)%images.length
+  picture.src=images[current].href
+  picture.alt=images[current].querySelector('img').alt
+  gallery.querySelector('p').textContent=(current+1)+' / '+images.length+' — '+picture.alt
+ }
+ images.forEach((link,i)=>link.onclick=event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey)return
+  event.preventDefault()
+  show(i)
+  gallery.showModal()
+ })
+ prev.onclick=()=>show(current-1)
+ next.onclick=()=>show(current+1)
+ close.onclick=()=>gallery.close()
+ gallery.onkeydown=event=>{
+  if(event.key==='ArrowRight')next.click()
+  if(event.key==='ArrowLeft')prev.click()
+ }
+ gallery.onclick=event=>{if(event.target===gallery)gallery.close()}
+}
