@@ -31,12 +31,12 @@ export function profile({projects,photos,github,arrow,preview}){
     <div class="visual"><img ${i===1||i===3?'loading="lazy"':''} src="assets/${thumb}.webp" alt="">${i===0?preview:''}</div>
     <div class="caption"><small>${i===3?'PC game · In development':type}</small><h3><a href="${id}.html">${name}${arrow}</a></h3><p>${summaries[i]}</p>${tech(projectTools[i])}</div></div>`
  }).join('')
- return `<section class="hero"><div class="photo"><img src="assets/tarik.webp" width="920" height="920" fetchpriority="high" alt="Tarik in a dark coat, seen from behind in a concrete courtyard"></div><div class="copy">
+ return `<section class="hero">
  <div class="eyebrow">Software developer</div><h1>Tarik Marton</h1>
- <p>I build tools for developers and musicians, online communities and indie games. I love starting a project with a question I can’t answer yet.</p>
+ <p>I build developer tools, music software and indie games. My favorite projects start with a question I can’t answer yet.</p>
  <div class="actions"><a class="button" href="#projects">View projects <span aria-hidden="true">↓</span></a><a href="#open-source">Open source</a></div>
- </div></section>
- <section id="projects"><div class="section-title"><h2>Selected projects</h2><span>01 — 04</span></div><div class="grid">${cards}</div></section>
+ </section>
+ <section id="projects"><div class="section-title"><h2>Selected projects</h2></div><div class="grid">${cards}</div></section>
  <section class="block" id="open-source"><h2>Open source</h2>
  ${repos.map(([slug,name,desc,stack])=>`<a class="repo" href="${github}/${slug}"><div><h3>${name}</h3><p>${desc}</p></div>${tech(stack)}${arrow}</a>`).join('')}
  <a class="more" href="${github}?tab=repositories">All repositories ${arrow}</a></section>
